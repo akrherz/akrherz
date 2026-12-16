@@ -307,5 +307,6 @@
 "python.analysis.diagnosticsSource": "Pylance + Pyright",
 "python.analysis.inlayHints": {
     "variableTypes": false
-}
+},
+"editor.inlayHints.enabled": "off"
 }
