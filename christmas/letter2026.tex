@@ -1,0 +1,222 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage{fullpage}
+\usepackage{csquotes}
+\usepackage[margin=0.75in,letterpaper]{geometry}
+\setlength{\footskip}{15pt}
+\setlength{\belowcaptionskip}{9pt}
+\usepackage{censor}
+\usepackage{wrapfig}
+\usepackage{xspace}
+\usepackage[margin=1cm,skip=9pt]{caption}
+\usepackage{ulem}
+\usepackage{tikz}
+\usepackage{siunitx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usetikzlibrary{shadows}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\textit{Annals of Domestic Affairs. Vol. 16, No. 1}}
+\fancyfoot[R]{\footnotesize DOI: 10.2026/herzmann-xmas-2026}
+
+% Reduce spacing around section/subsection headings
+\titlespacing*{\section}{0pt}{1.5ex}{1ex}
+\titlespacing*{\subsection}{0pt}{1ex}{0.5ex}
+
+% https://tex.stackexchange.com/questions/5226/keyboard-font-for-latex
+\newcommand*\keys[1]{%
+  \tikz[baseline=(key.base)]
+    \node[%
+      draw,
+      fill=white,
+      drop shadow={shadow xshift=0.25ex,shadow yshift=-0.25ex,fill=black,opacity=0.75},
+      rectangle,
+      rounded corners=2pt,
+      inner sep=1pt,
+      line width=0.5pt,
+      minimum width=1.1em,
+      font=\scriptsize\sffamily
+    ](key) {#1\strut}
+  ;
+}
+
+\linespread{0.95}
+\def\degC{$^{\circ}$C }
+\def\degf{$^{\circ}$F }
+\def\vol #1 {{\bf #1}, $\;\;$}
+\def\refer{\par\noindent\hangindent\parindent\hangafter1}
+
+
+\title{\vspace{-2.0cm}Herzmann Family Christmas Letter 2026}
+\author{Daryl Herzmann${}^1$, Elizabeth Herzmann${}^2$, Margaret 
+Herzmann${}^3$,\\
+Robert Herzmann${}^3$, AND Charlotte Herzmann${}^3$ \\
+\textit{${}^1$Corresponding Author},
+\it{${}^2$Ambivalent Life Partner},
+\it{${}^3$Convoluted Children}}
+\date{Received: 18 Dec 2026 | Major Revisions: 19 Dec 2026 | Published: 19 Dec 2026}
+
+\makeatletter
+\newenvironment{tablehere}
+  {\def\@captype{table}}
+  {}
+
+\newenvironment{figurehere}
+  {\def\@captype{figure}}
+  {}
+\makeatother
+
+\newcommand{\Line}[0]{%
+  \rule{0cm}{0cm}\\\hrule\rule{0cm}{0cm}%
+}
+
+%\addtolength{\textheight}{1.5in}
+
+\begin{document}
+\maketitle
+\vspace{-1.4cm}
+\renewcommand{\abstractname}{Abstract\makebox[0pt][l]{\hspace{1cm}%
+  \tikz[baseline=(stamp.base)] \node[draw=red, text=red, rotate=3, thick,
+    font=\bfseries\footnotesize] (stamp) {PEER REVIEWED UNDER DURESS};}}
+\begin{abstract}
+Ermahgerd! The over-engineered summary of the Herzmann family's 2026 adventures is at hand.
+By now, the reader should understand how to infer the veracity of the accounts contained herein.
+Results indicate that all five subjects remained employed, enrolled, or otherwise accounted for.
+\end{abstract}
+
+\vspace{-0.5cm}
+
+\noindent\makebox[\linewidth]{\rule{\textwidth}{1pt}}
+
+\begin{multicols}{2}
+
+\section{Materials and Methods} 
+
+Our primary family unit consists of Daryl
+\enquote{Daryl} (48), Elizabeth \enquote{Liz} (\textit{Meaning of Life}),
+Margaret \enquote{Maggie Moo} (13), Robert \enquote{Robert} (12), and
+Charlotte \enquote{Little Burg} (9).
+
+\subsection{Housing and Domestics}
+
+Our two guinea pigs (\textit{Cavia porcellus}), one gerbil (\textit{Meriones unguiculatus}),
+and neglected guppy fish (\textit{Poecilia reticulata}) continue their residency within
+our household without known attempt of escaping.  The children's commitment to animal
+husbandry remains largely theoretical.
+
+We thankfully avoided any catastrophic vehicle failures for the year, which is
+notable given all the urgent phone calls we receive regarding expiring car warranties.
+Liz enjoys that the new van has a steering wheel and seats that are both heated.
+
+We remain at the same house and avoided any domestic upheavals.  The house survived
+the deluge of storms that brought 59.99 $inches$ (1524 $mm$) of precipitation to date
+for the year.
+
+\subsection{Marital Status}
+
+Plans to celebrate our ${15}^{th}$ wedding anniversary in our ${16}^{th}$ year
+of marriage were thwarted. So the new plan is to celebrate during a year divisible
+by infinity.
+
+Daryl lives by the adage \enquote{I'd be more apathetic if I weren't so lethargic} (Griffin, 2001).
+His Iowa State University work was marred by his family and colleagues 
+with a surprise 25$^{th}$ employment anniversary party.  Any attempts at improving mental health
+or physical fitness during the year were fruitless.
+
+Liz notes that nothing has changed in her life and that repeating any of the previous
+year's paragraphs here would suffice, sans the parts about new pregnancies. She still
+teaches at Ankeny Southview (Ankeny, IA) and volunteers for many things to support
+the children's activities.
+
+\begin{figurehere}
+    \centering   
+    \resizebox{.95\columnwidth}{!}{\includegraphics[angle=0]{plots/2026_gannt.eps}}
+    \caption{Itinerary of Bliss. Parental resources at 100\% utilization.}
+\end{figurehere}
+
+\section{Miss Charlotte}
+
+Charlotte is in ${4}^{th}$ grade. She plays soccer year-round (Figure~1), loves
+science and math at school, and remains undersized.  She does not need height to
+make an impact. Her NFL fantasy
+football team has improved since last season. She dressed up as 
+\enquote{Hermione Granger from Harry Potter\textsuperscript{™}} for Halloween.
+She has an obsession with all Harry Potter-related things. She is turning 10 on December 28th.
+She is an official member of the Iowa Juniors' fourth grade volleyball team, made up of a lot of
+girls she knows from other activities, namely soccer. Charlotte decided to follow Maggie's
+example and collect donations for her birthday last year (Figure~2) and will do so
+again this year.
+
+\begin{figurehere}
+    \centering   
+    \resizebox{.95\columnwidth}{!}{\includegraphics[angle=0]{plots/2026_fig2.eps}}
+    \caption{Charlotte's food pantry donation haul from her previous birthday.}
+\end{figurehere}
+
+\section{Mr Robert}
+
+${7}^{th}$-grader Robert achieved \textit{Star Scout Rank} for \sout{Boy Scouts}
+Scouting America. He had very good weather luck camping this year with the
+scouts and earned enough in popcorn sales to go to camp for free next year. Thanks dear reader!
+He participated in \textit{Mock Trial} at school and hopes to
+avoid the real thing later in life.  He continued with school robotics, Parks and
+Rec basketball, and piano. He enjoys watching sports and playing in fantasy leagues
+and hopes to have real money someday to wager on sports. He also maintained a small vegetable
+garden and got to drive a mower for the first time (Figure~3).
+
+\begin{figurehere}
+    \centering
+    \resizebox{.95\columnwidth}{!}{\includegraphics[angle=0]{plots/2026_fig3.eps}}
+    \caption{Robert learning the value of hard work through sedentary labor on a neighbor's rig.}
+\end{figurehere}
+
+
+\section{Miss Maggie}
+
+Maggie is an ${8}^{th}$ grader and is looking forward to driving soon!
+She moved to Northview (8th--9th building) and recently made a 4-year plan for high school.
+She chooses
+to help out with PEOPEL PE (special needs physical education) and also spends her study hall in Lynamland (the special education room).
+She continues to enjoy band and has had one out of eight band concerts this year. Before school, her
+mornings are filled with jazz band and honor band. She continues with non-competitive dance
+but has recently switched studios.
+She also plays on Iowa Juniors' 14 Red volleyball team and helps out with Charlotte's team.
+
+\section{Family Vacation}
+
+Our formal summer trip took us to scenic southwest Florida. While we did not discover
+any hurricanes nor Juan Ponce de León's fabled fountain of youth, we did see plenty
+of sunshine, dolphins, beaches, and the occasional alligator. We first spent a few days
+at a beach resort near Tampa Bay, then slummed it up for a few days at an Airbnb in
+Fort Myers. We also checked off another national park by visiting Everglades National Park,
+where we enjoyed an airboat ride captained by a member of the Cajun Navy.
+
+\begin{figurehere}
+    \centering   
+    \resizebox{.95\columnwidth}{!}{\includegraphics[angle=0]{plots/2026_fig4.eps}}
+  \caption{Boat ride in the Everglades.}
+\end{figurehere}
+
+\emph{Acknowledgments} Thank you for your support of our family, and we look
+forward to the few full-throated rebuttal letters that invariably follow our
+annual missive as folks take umbrage. Full
+\LaTeX\xspace source of this letter can be found on Daryl's GitHub page. 
+
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{
+\textbf{AI Disclosure}: Generative AI attempted to tone down the rhetoric, but
+failed to grasp the gravitas and 3-D chess happening.
+}}
+
+\section{References}
+
+\refer GitHub. \texttt{https://github.com/akrherz/akrherz}, last viewed on 19 Dec 2026.
+\refer Griffin, P. \textit{Family Guy} (S3: E13) 2001.
+
+\end{multicols}
+
+\end{document}
